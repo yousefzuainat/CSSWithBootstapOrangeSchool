@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyWebsite - Landing Page (No Bootstrap)</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container navbar-container">
+        <a class="navbar-brand" href="#">MyWebsite</a>
+        <button class="navbar-toggler" aria-label="Toggle navigation" id="navbar-toggler">
+          <i class="bi bi-list"></i>
+        </button>
+        <div class="navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="container hero-content">
+        <h1 class="hero-title">Welcome to Our Website</h1>
+        <p class="hero-subtitle">Creating responsive and modern web designs.</p>
+        <a href="#services" class="btn btn-primary">Get Started</a>
+      </div>
+    </header>
+
+    <section id="services" class="services section-padding bg-light">
+      <div class="container text-center">
+        <div class="section-heading">
+          <h2>Our Services</h2>
+          <div class="heading-divider"></div>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <i class="bi bi-gear-fill"></i>
+            <h4>Service One</h4>
+            <p>Description of service one.</p>
+          </div>
+          <div class="service-card">
+            <i class="bi bi-code-slash"></i>
+            <h4>Service Two</h4>
+            <p>Description of service two.</p>
+          </div>
+          <div class="service-card">
+            <i class="bi bi-bar-chart-fill"></i>
+            <h4>Service Three</h4>
+            <p>Description of service three.</p>
+          </div>
+          <div class="service-card">
+            <i class="bi bi-palette-fill"></i>
+            <h4>Service Four</h4>
+            <p>Description of service four.</p>
+          </div>
+          <div class="service-card">
+            <i class="bi bi-laptop"></i>
+            <h4>Service Five</h4>
+            <p>Description of service five.</p>
+          </div>
+          <div class="service-card">
+            <i class="bi bi-phone"></i>
+            <h4>Service Six</h4>
+            <p>Description of service six.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about section-padding section-border">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image">
+            <img src="images/about_us_team.png" alt="About our team" />
+          </div>
+          <div class="about-text">
+            <h2>About Us</h2>
+            <h5>Learn more about our company.</h5>
+            <p>
+              We are a dedicated team providing high-quality web solutions. Our
+              goal is to help your business grow and succeed online. We
+              specialize in creating modern, responsive, and robust websites
+              that deliver an exceptional user experience across all devices. We
+              have you covered from design to deployment.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer id="contact" class="footer">
+      <div class="container">
+        <p>&copy; 2024 MyWebsite. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      const toggler = document.getElementById('navbar-toggler');
+      const navbarNav = document.getElementById('navbarNav');
+      toggler.addEventListener('click', () => {
+        navbarNav.classList.toggle('show');
+      });
+    </script>
+  </body>
+</html>

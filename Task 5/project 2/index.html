@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Responsive Custom</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Montserrat', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f0f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 40px;
+        }
+
+        .page-container {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 1000px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar {
+            background-color: #0b1528;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-box {
+            writing-mode: vertical-rl;
+            transform: rotate(180deg);
+            font-weight: 800;
+            font-size: 16px;
+            letter-spacing: 2px;
+            margin-right: 15px;
+            line-height: 1;
+        }
+
+        .brand-name {
+            color: #de6e56;
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 11px;
+            font-weight: 700;
+            margin-left: 25px;
+            text-transform: capitalize;
+            letter-spacing: 0.5px;
+            transition: opacity 0.2s;
+        }
+
+        .nav-links a:hover {
+            opacity: 0.8;
+        }
+
+        .hamburger {
+            display: none;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        .content {
+            padding: 80px 20px 100px;
+            text-align: center;
+            background-color: #fff;
+        }
+
+        .content h1 {
+            color: #0b1528;
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: #555;
+            font-size: 14px;
+            margin-bottom: 60px;
+        }
+
+        .form-group {
+            max-width: 500px;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 10px;
+            font-weight: 800;
+            color: #333;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .form-group select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ccc;
+            border-radius: 2px;
+            font-size: 14px;
+            color: #666;
+            appearance: none;
+            background: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2 5l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 15px center/8px;
+            background-color: #fff;
+        }
+
+        .form-group select:focus {
+            outline: none;
+            border-color: #888;
+        }
+
+        .inquiries {
+            text-align: center;
+            font-weight: 800;
+            color: #0b1528;
+            font-size: 13px;
+            margin-top: 60px;
+        }
+
+        .footer {
+            background-color: #f3e9d4;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .footer h4 {
+            font-weight: 800;
+            color: #0b1528;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .footer a {
+            color: #0b1528;
+            font-weight: 800;
+            font-size: 11px;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .footer a span {
+            margin-left: 4px;
+            font-size: 16px;
+            line-height: 1;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+
+        @media (max-width: 900px) {
+            body {
+                padding: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 0;
+            }
+
+            .page-container {
+                box-shadow: none; 
+                max-width: 100%; 
+            }
+
+            .nav-links {
+                display: none; 
+            }
+
+            .hamburger {
+                display: block; 
+            }
+
+            .navbar {
+                padding: 20px;
+            }
+
+            .content {
+                padding: 60px 20px 80px; 
+            }
+
+            .content h1 {
+                font-size: 28px;
+            }
+
+            .form-group {
+                width: 100%; 
+            }
+            
+            .subtitle {
+                margin-bottom: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page-container">
+        <nav class="navbar">
+            <div class="brand">
+                <div class="logo-box">DSC</div>
+                <div class="brand-name">DOLLAR SHAVE CLUB</div>
+            </div>
+            
+            <div class="nav-links">
+                <a href="#">Shop</a>
+                <a href="#">Original Content</a>
+                <a href="#">Gift</a>
+                <a href="#">Account</a>
+                <a href="#">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                      <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l.84 4.479 9.144-.459L13.89 4H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+                    </svg>
+                </a>
+            </div>
+
+            <div class="hamburger">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" viewBox="0 0 16 16">
+                  <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"/>
+                </svg>
+            </div>
+        </nav>
+
+        <main class="content">
+            <h1>Contact Us</h1>
+            <p class="subtitle">Question not answered yet? We are here to help!</p>
+
+            <div class="form-group">
+                <label>HOW CAN WE HELP YOU TODAY? *</label>
+                <select>
+                    <option selected>-</option>
+                    <option>Technical Issue</option>
+                    <option>Billing Question</option>
+                    <option>Other</option>
+                </select>
+                
+                <div class="inquiries">
+                    Partnerships and Media Inquiries
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <h4>Questions not answered?</h4>
+            <a href="#">Contact us <span>&#8250;</span></a>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Website - Task 4</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4 text-uppercase tracking-wide" href="#">
+                <i class="bi bi-rocket-takeoff me-2 text-primary"></i>TechCorp
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fw-semibold">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+                <div class="d-flex ms-lg-3 mt-3 mt-lg-0">
+                    <a href="#contact" class="btn btn-primary rounded-pill px-4">Get a Quote</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-primary bg-gradient text-white text-center py-5">
+        <div class="container py-5 my-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h1 class="display-3 fw-bolder mb-3 text-shadow">We Build Digital Experiences</h1>
+                    <p class="lead mb-5 fw-normal fs-4 text-white-50">Empowering your business with scalable, robust, and innovative software solutions designed for the modern web.</p>
+                    <div class="d-grid gap-3 d-sm-flex justify-content-sm-center">
+                        <a class="btn btn-light btn-lg px-4 rounded-pill fw-bold" href="#services">Our Services</a>
+                        <a class="btn btn-outline-light btn-lg px-4 rounded-pill fw-bold" href="#contact">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-5 bg-light" id="services">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold display-5 mb-3">Our Services</h2>
+                <p class="text-muted lead mx-auto" style="max-width: 600px;">We offer a wide range of top-notch services to help your business reach its maximum potential.</p>
+            </div>
+            <div class="row gx-4 gx-lg-5 gy-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm border-0 text-center p-4 transition-transform custom-hover">
+                        <div class="card-body">
+                            <div class="feature bg-primary bg-gradient text-white rounded-circle mb-4 mx-auto d-flex align-items-center justify-content-center" style="width: 80px; height: 80px;">
+                                <i class="bi bi-laptop display-5"></i>
+                            </div>
+                            <h4 class="card-title fw-bold">Web Development</h4>
+                            <p class="card-text text-muted mt-3">Custom, responsive websites built with the latest technologies to ensure performance and scalability.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm border-0 text-center p-4">
+                        <div class="card-body">
+                            <div class="feature bg-success bg-gradient text-white rounded-circle mb-4 mx-auto d-flex align-items-center justify-content-center" style="width: 80px; height: 80px;">
+                                <i class="bi bi-phone display-5"></i>
+                            </div>
+                            <h4 class="card-title fw-bold">Mobile Apps</h4>
+                            <p class="card-text text-muted mt-3">Native and cross-platform mobile applications that provide excellent user experiences on any device.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm border-0 text-center p-4">
+                        <div class="card-body">
+                            <div class="feature bg-info bg-gradient text-white rounded-circle mb-4 mx-auto d-flex align-items-center justify-content-center" style="width: 80px; height: 80px;">
+                                <i class="bi bi-cloud-arrow-up display-5"></i>
+                            </div>
+                            <h4 class="card-title fw-bold">Cloud Solutions</h4>
+                            <p class="card-text text-muted mt-3">Secure and reliable cloud hosting and architecture to keep your data safe and accessible everywhere.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm border-0 text-center p-4">
+                        <div class="card-body">
+                            <div class="feature bg-danger bg-gradient text-white rounded-circle mb-4 mx-auto d-flex align-items-center justify-content-center" style="width: 80px; height: 80px;">
+                                <i class="bi bi-search display-5"></i>
+                            </div>
+                            <h4 class="card-title fw-bold">SEO Optimization</h4>
+                            <p class="card-text text-muted mt-3">Boost your online visibility and drive organic traffic through proven search engine optimization strategies.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm border-0 text-center p-4">
+                        <div class="card-body">
+                            <div class="feature bg-warning bg-gradient text-dark rounded-circle mb-4 mx-auto d-flex align-items-center justify-content-center" style="width: 80px; height: 80px;">
+                                <i class="bi bi-palette display-5"></i>
+                            </div>
+                            <h4 class="card-title fw-bold">UI/UX Design</h4>
+                            <p class="card-text text-muted mt-3">Beautiful, intuitive interfaces crafted to enhance user engagement and conversion rates.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm border-0 text-center p-4">
+                        <div class="card-body">
+                            <div class="feature bg-secondary bg-gradient text-white rounded-circle mb-4 mx-auto d-flex align-items-center justify-content-center" style="width: 80px; height: 80px;">
+                                <i class="bi bi-shield-check display-5"></i>
+                            </div>
+                            <h4 class="card-title fw-bold">Cyber Security</h4>
+                            <p class="card-text text-muted mt-3">Comprehensive security audits and implementation to protect your systems from modern vulnerabilities.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 border-top" id="testimonials">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold display-5 mb-3">What Our Clients Say</h2>
+                <p class="text-muted lead mx-auto" style="max-width: 600px;">Don't just take our word for it—see what others are saying about our top-tier services.</p>
+            </div>
+            <div class="row gx-4 gx-lg-5 justify-content-center">
+                <div class="col-lg-10">
+                    <div class="row gx-4 gx-lg-5">
+                        <div class="col-md-6 mb-4 mb-md-0">
+                            <div class="card border-0 bg-light p-4 rounded-4 shadow-sm h-100">
+                                <div class="card-body position-relative">
+                                    <i class="bi bi-quote fs-1 text-primary position-absolute top-0 start-0 opacity-25" style="transform: translate(-10px, -20px);"></i>
+                                    <p class="card-text fs-5 font-italic text-secondary mt-3">"TechCorp completely transformed our online presence. Their team is professional, fast, and delivered exactly what we needed within budget."</p>
+                                    <div class="d-flex align-items-center mt-4 pt-3 border-top">
+                                        <img src="https://ui-avatars.com/api/?name=Sarah+Jen&background=0D8ABC&color=fff" class="rounded-circle me-3" alt="Sarah Jen" width="50" height="50">
+                                        <div>
+                                            <h6 class="fw-bold mb-0">Sarah Jenkins</h6>
+                                            <small class="text-muted">CEO, Marketing Hub</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card border-0 bg-light p-4 rounded-4 shadow-sm h-100">
+                                <div class="card-body position-relative">
+                                    <i class="bi bi-quote fs-1 text-primary position-absolute top-0 start-0 opacity-25" style="transform: translate(-10px, -20px);"></i>
+                                    <p class="card-text fs-5 font-italic text-secondary mt-3">"The mobile app they built for us is incredible. Our user retention has doubled since launch. I highly recommend their development team!"</p>
+                                    <div class="d-flex align-items-center mt-4 pt-3 border-top">
+                                        <img src="https://ui-avatars.com/api/?name=Mark+Smith&background=198754&color=fff" class="rounded-circle me-3" alt="Mark Smith" width="50" height="50">
+                                        <div>
+                                            <h6 class="fw-bold mb-0">Mark Smith</h6>
+                                            <small class="text-muted">Founder, StartUp Inc.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light" id="contact">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-lg rounded-4">
+                        <div class="card-body p-5">
+                            <div class="text-center mb-4">
+                                <div class="feature bg-primary bg-gradient-primary text-white rounded-circle mb-3 mx-auto d-flex align-items-center justify-content-center shadow" style="width: 60px; height: 60px;">
+                                    <i class="bi bi-envelope fs-2"></i>
+                                </div>
+                                <h2 class="fw-bold">Contact Us</h2>
+                                <p class="text-muted">Have a question? We'd love to hear from you.</p>
+                            </div>
+                            <form>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <div class="form-floating mb-3">
+                                            <input class="form-control" id="name" type="text" placeholder="Enter your name" required />
+                                            <label for="name">Full name</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-floating mb-3">
+                                            <input class="form-control" id="email" type="email" placeholder="name@example.com" required />
+                                            <label for="email">Email address</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="form-floating mb-3">
+                                    <input class="form-control" id="phone" type="tel" placeholder="(123) 456-7890" />
+                                    <label for="phone">Phone number</label>
+                                </div>
+                                <div class="form-floating mb-4">
+                                    <textarea class="form-control" id="message" type="text" placeholder="Enter your message here..." style="height: 10rem" required></textarea>
+                                    <label for="message">Message</label>
+                                </div>
+                                <div class="d-grid mt-2">
+                                    <button class="btn btn-primary btn-lg rounded-pill fw-bold" id="submitButton" type="submit">Send Message</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-5 mt-auto">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="text-uppercase fw-bold text-primary mb-3"><i class="bi bi-rocket-takeoff me-2"></i>TechCorp</h5>
+                    <p class="text-white-50">Empowering businesses through cutting-edge digital solutions. Your partner in technological innovation.</p>
+                    <div class="d-flex mt-3">
+                        <a href="#" class="text-white-50 text-decoration-none me-3"><i class="bi bi-twitter fs-5 hover-white"></i></a>
+                        <a href="#" class="text-white-50 text-decoration-none me-3"><i class="bi bi-facebook fs-5 hover-white"></i></a>
+                        <a href="#" class="text-white-50 text-decoration-none me-3"><i class="bi bi-linkedin fs-5 hover-white"></i></a>
+                        <a href="#" class="text-white-50 text-decoration-none"><i class="bi bi-instagram fs-5 hover-white"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="fw-bold mb-3">Links</h5>
+                    <ul class="list-unstyled text-white-50">
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-white">Home</a></li>
+                        <li class="mb-2"><a href="#services" class="text-white-50 text-decoration-none hover-white">Services</a></li>
+                        <li class="mb-2"><a href="#testimonials" class="text-white-50 text-decoration-none hover-white">Testimonials</a></li>
+                        <li class="mb-2"><a href="#contact" class="text-white-50 text-decoration-none hover-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3">Legal</h5>
+                    <ul class="list-unstyled text-white-50">
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-white">Terms of Service</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-white">Privacy Policy</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-white">Cookie Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3">Contact</h5>
+                    <ul class="list-unstyled text-white-50">
+                        <li class="mb-2"><i class="bi bi-geo-alt me-2 text-primary"></i>123 Tech Street, NY 10001</li>
+                        <li class="mb-2"><i class="bi bi-telephone me-2 text-primary"></i>+1 (555) 123-4567</li>
+                        <li class="mb-2"><i class="bi bi-envelope me-2 text-primary"></i>info@techcorp.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center text-white-50 border-top border-secondary pt-4 mt-4">
+                <small>&copy; 2024 TechCorp. All rights reserved.</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        .hover-white:hover { color: white !important; }
+        
+        .card { transition: transform 0.2s, box-shadow 0.2s; }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important; }
+    </style>
+</body>
+</html>
